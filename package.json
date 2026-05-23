@@ -1,0 +1,49 @@
+{
+  "name": "afm-logseq",
+  "version": "0.1.0",
+  "description": "Logseq plugin rendering Aozora Flavored Markdown (afm)",
+  "main": "dist/main.js",
+  "logseq": {
+    "id":   "afm-logseq",
+    "icon": "icon.png",
+    "title": "Aozora Flavored Markdown"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev":       "node esbuild.config.mjs",
+    "build":     "tsc --noEmit && node esbuild.config.mjs production",
+    "typecheck": "tsc --noEmit",
+    "lint":      "eslint src --ext .ts",
+    "test":      "vitest run"
+  },
+  "keywords": [
+    "logseq",
+    "logseq-plugin",
+    "markdown",
+    "japanese",
+    "aozora",
+    "ruby",
+    "tategaki"
+  ],
+  "author": "afm-logseq contributors",
+  "license": "(Apache-2.0 OR MIT)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/P4suta/afm-logseq.git"
+  },
+  "homepage": "https://github.com/P4suta/afm-logseq",
+  "bugs": "https://github.com/P4suta/afm-logseq/issues",
+  "dependencies": {
+    "@logseq/libs": "latest"
+  },
+  "devDependencies": {
+    "esbuild":      "latest",
+    "typescript":   "latest",
+    "@types/node":  "latest",
+    "eslint":       "latest",
+    "@typescript-eslint/parser":        "latest",
+    "@typescript-eslint/eslint-plugin": "latest",
+    "vitest":       "latest"
+  }
+}
